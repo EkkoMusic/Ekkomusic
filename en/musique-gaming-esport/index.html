@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>!function(){var l=localStorage.getItem('ekko_lang'),p=location.pathname.replace(/^\/en/,'')||'/';if(l==='fr'||(!l&&navigator.language.startsWith('fr'))){location.replace(p);}}();</script>
+  <script>!function(){try{var p=location.pathname.replace(/^\/en/,'')||'/';if(localStorage.getItem('ekko_lang')==='fr')location.replace(p);}catch(e){}}();</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gaming &amp; Esports Music Composer | Ekko Music</title>
