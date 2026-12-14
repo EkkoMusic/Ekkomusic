@@ -1,123 +1,358 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ===== Pages FR ===== -->
 
   <url>
     <loc>https://ekko-music.fr/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/a-propos/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/a-propos/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/contact/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/contact/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/compositeur-musique-a-l-image/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/compositeur-musique-a-l-image/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/compositeur-musique-a-l-image/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/musique-trailer/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/musique-trailer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/musique-trailer/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/musique-gaming-esport/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/musique-gaming-esport/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/musique-gaming-esport/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/sound-design/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/sound-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/sound-design/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/projets/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/projets/blue-rising-karmine-corp/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/blue-rising-karmine-corp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/blue-rising-karmine-corp/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/projets/ascension-i-zerator/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/ascension-i-zerator/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/ascension-i-zerator/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/projets/ascension-ii-zerator/</loc>
-    <lastmod>2026-09-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/ascension-ii-zerator/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/ascension-ii-zerator/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/projets/galions-trailer-lancement/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://ekko-music.fr/projets/decimus-clothes/</loc>
-    <lastmod>2026-09-08</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://ekko-music.fr/projets/king-con/</loc>
-    <lastmod>2026-09-08</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://ekko-music.fr/projets/tcg-decimus/</loc>
-    <lastmod>2026-09-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/galions-trailer-lancement/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/galions-trailer-lancement/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/projets/galion-2026/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/galion-2026/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/galion-2026/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/projets/decimus-clothes/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/decimus-clothes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/decimus-clothes/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/projets/king-con/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/king-con/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/king-con/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/projets/tcg-decimus/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/tcg-decimus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/tcg-decimus/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://ekko-music.fr/projets/900k-zerator/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/900k-zerator/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/900k-zerator/"/>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/projets/tablequest-teaser/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/tablequest-teaser/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/tablequest-teaser/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/projets/impureza/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/impureza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/impureza/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/projets/decimus-esport/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- ===== Pages EN ===== -->
+
+  <url>
+    <loc>https://ekko-music.fr/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/a-propos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/a-propos/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/contact/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/compositeur-musique-a-l-image/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/compositeur-musique-a-l-image/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/compositeur-musique-a-l-image/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/musique-trailer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/musique-trailer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/musique-trailer/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/musique-gaming-esport/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/musique-gaming-esport/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/musique-gaming-esport/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/sound-design/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/sound-design/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/sound-design/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/blue-rising-karmine-corp/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/blue-rising-karmine-corp/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/blue-rising-karmine-corp/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/ascension-i-zerator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/ascension-i-zerator/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/ascension-i-zerator/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/ascension-ii-zerator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/ascension-ii-zerator/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/ascension-ii-zerator/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/galions-trailer-lancement/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/galions-trailer-lancement/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/galions-trailer-lancement/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/galion-2026/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/galion-2026/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/galion-2026/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/decimus-clothes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/decimus-clothes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/decimus-clothes/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/king-con/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/king-con/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/king-con/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/tcg-decimus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/tcg-decimus/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/tcg-decimus/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/900k-zerator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/900k-zerator/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/900k-zerator/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/tablequest-teaser/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/tablequest-teaser/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/tablequest-teaser/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://ekko-music.fr/en/projets/impureza/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ekko-music.fr/en/projets/impureza/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ekko-music.fr/projets/impureza/"/>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
 
 </urlset>
